@@ -1,0 +1,13 @@
+Metric,Value
+duplicate_customer_ids,0
+missing_total_charges_before,11
+total_charges_imputed,11
+missing_total_charges_after,0
+source_records,7043
+processed_records,7043
+processed_columns,30
+remaining_missing_values,0
+churned_customers,1869
+retained_customers,5174
+churn_rate,26.54
+validation_status,PASSED

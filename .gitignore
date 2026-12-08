@@ -1,0 +1,35 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated logs
+logs/*.log
+
+# Generated datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Generated model binaries
+models/*.joblib
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+PaymentMethod,TotalCustomers,ChurnedCustomers,ChurnRate,MonthlyCharges
+Bank transfer (automatic),1544,258,16.71,103745.45
+Credit card (automatic),1522,232,15.24,101231.85
+Electronic check,2365,1071,45.29,180345.0
+Mailed check,1612,308,19.11,70794.3

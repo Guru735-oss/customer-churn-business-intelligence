@@ -1,0 +1,5 @@
+TenureGroup,TotalCustomers,ChurnedCustomers,ChurnRate,MonthlyCharges
+0-12 Months,2186,1037,47.44,122629.75
+13-24 Months,1024,294,28.71,62829.85
+25-48 Months,1594,325,20.39,105093.3
+49+ Months,2239,213,9.51,165563.7
